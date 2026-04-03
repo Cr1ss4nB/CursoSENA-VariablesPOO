@@ -1,0 +1,10 @@
+Reflexionar sobre la importancia del uso de ciclos de repetición
+
+1. ¿Es realmente necesario utilizar los ciclos de repetición?
+
+Sí porque los ciclos de repetición permiten ejecutar una misma instrucción varias veces sin necesidad de escribirla repetidamente. Esto facilita el desarrollo de programas que trabajan con grandes cantidades de datos, mejora la eficiencia del código y reduce errores, ya que se evita la duplicación innecesaria de instrucciones.
+
+2. Aunque se optimizan recursos del sistema, ¿considera que sería más legible continuar escribiendo los códigos, repitiendo las instrucciones, y no utilizando estas herramientas del lenguaje?
+
+No sería más legible escribir instrucciones repetidas ya que el código se vuelve más largo, difícil de entender y más propenso a errores. El uso de ciclos de repetición permite que el código sea más organizado, claro y fácil de mantener, ya que una sola estructura controla la repetición de procesos en lugar de copiar y pegar las mismas líneas varias veces.
+

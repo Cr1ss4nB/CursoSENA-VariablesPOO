@@ -1,0 +1,7 @@
+¿Qué relevancia tienen las variables en el desarrollo de un programa con lenguaje Java?
+
+Las variables son fundamentales en un programa porque permiten almacenar y manipular la información que el usuario ingresa y los resultados que se generan. Con las variables es posible guardar datos como números, textos y resultados que se pueden inicializar en cero e ir cambiando a medida que avanza el programa mediante cálculos. Permite la toma de decisiones y muestra la información correctamente según deseemos.
+
+¿Por qué es importante tener en cuenta la jerarquía de operadores en los cálculos realizados dentro de los programas?
+
+Es importante tener en cuenta la jerarquía de operadores porque define el orden en que se realizan las operaciones matemáticas dentro de una expresión. Si no se respeta esta jerarquía los resultados pueden ser incorrectos. Al conocerla, el programador puede usar correctamente los paréntesis y operadores para asegurar que los cálculos se realicen de forma lógica y precisa.
